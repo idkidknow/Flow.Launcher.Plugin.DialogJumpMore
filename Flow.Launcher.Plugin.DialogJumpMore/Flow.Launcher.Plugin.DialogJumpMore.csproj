@@ -1,13 +1,12 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFramework>net7.0-windows</TargetFramework>
+    <TargetFramework>net9.0-windows</TargetFramework>
     <LangVersion>latest</LangVersion>
-    <AssemblyName>Flow.Launcher.Plugin.DirQuickJump</AssemblyName>
-    <PackageId>Flow.Launcher.Plugin.DirQuickJump</PackageId>
+    <PackageId>Flow.Launcher.Plugin.DialogJumpMore</PackageId>
     <Authors>idkana</Authors>
-    <PackageProjectUrl>https://github.com/idkidknow/Flow.Launcher.Plugin.DirQuickJump</PackageProjectUrl>
-    <RepositoryUrl>https://github.com/idkidknow/Flow.Launcher.Plugin.DirQuickJump</RepositoryUrl>
+    <PackageProjectUrl>https://github.com/idkidknow/Flow.Launcher.Plugin.DialogJumpMore</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/idkidknow/Flow.Launcher.Plugin.DialogJumpMore</RepositoryUrl>
     <PackageTags>flow-launcher flow-plugin</PackageTags>
     <CopyLocalLockFileAssemblies>true</CopyLocalLockFileAssemblies>
     <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
@@ -31,9 +30,8 @@
 
   <ItemGroup>
     <PackageReference Include="FlaUI.UIA3" Version="5.0.0" />
-    <PackageReference Include="Flow.Launcher.Plugin" Version="4.4.0" />
-    <PackageReference Include="H.InputSimulator" Version="1.4.2" />
-    <PackageReference Include="Microsoft.Windows.CsWin32" Version="0.3.106">
+    <PackageReference Include="Flow.Launcher.Plugin" Version="5.0.0" />
+    <PackageReference Include="Microsoft.Windows.CsWin32" Version="0.3.183">
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
       <PrivateAssets>all</PrivateAssets>
     </PackageReference>

@@ -1,0 +1,12 @@
+{
+    "ID": "2689AA3E06704F79AD443FA47EC64626",
+    "ActionKeyword": "*",
+    "Name": "DialogJumpMore",
+    "Description": "Show Explorer/DirectoryOpus/OneCommander/XYplorer paths in DialogJump window",
+    "Author": "idkana",
+    "Version": "2.0.0",
+    "Language": "csharp",
+    "Website": "https://github.com/idkidknow/Flow.Launcher.Plugin.DialogJumpMore",
+    "IcoPath": "icon.png",
+    "ExecuteFileName": "Flow.Launcher.Plugin.DialogJumpMore.dll"
+}

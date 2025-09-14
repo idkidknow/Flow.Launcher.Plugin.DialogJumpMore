@@ -1,13 +1,14 @@
-Flow.Launcher.Plugin.DirQuickJump
+Flow.Launcher.Plugin.DialogJumpMore
 ==================
 
-A plugin for the [Flow launcher](https://github.com/Flow-Launcher/Flow.Launcher).
+A plugin for the [Flow Launcher](https://github.com/Flow-Launcher/Flow.Launcher).
 
-When opening or saving files, quickly jump to the directory you already opened in File Explorer. Inspired by Listary Quick Switch.
+Show Explorer/DirectoryOpus/OneCommander/XYplorer paths in DialogJump window.
 
-Tested on Windows 11 and supposed to work on Windows 10
+The DialogJump window of Flow Launcher shows nothing when the search box is empty.
+You can type a single `/` to show all paths.
 
-![usage](./usage.gif)
+WIP: shortcut jump
 
 ## Supported file managers
 
